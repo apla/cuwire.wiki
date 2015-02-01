@@ -1,5 +1,6 @@
 ---
 
+layout: wiki-cli-page
 permalink: /cli/Guide/
 
 ---
