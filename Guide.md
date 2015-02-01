@@ -1,6 +1,7 @@
 ---
 
 permalink: /cli/Guide/
+
 ---
 
 # Cli guide
