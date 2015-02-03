@@ -17,7 +17,7 @@ Compilation, upload and serial monitor is tested without issues on:
 
  * Atmel AVR: Arduino Uno, Arduino Mega 2560, Arduino Pro mini clone with USB-UART adapter;
  * Atmel ARM: Arduino Due
- * Nordic ARM: Rfduino ([HOWTO](https://github.com/apla/brackets-cuwire/wiki/platform:-RFDuino))
+ * Nordic ARM: Rfduino ([HOWTO](PlatformsRFduino))
 
 ## New platforms
 
