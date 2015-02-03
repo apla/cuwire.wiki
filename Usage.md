@@ -117,7 +117,7 @@ build folder: <span class="path">/var/folders/r4/d4l8c_ts4rsdc670pdkbtr0m0000gp/
 </pre></div>
 
 ## Sketch compilation, then upload. You can use `-p` (port) parameter to define port.
-Or use `-b` (board) parameter to automatically guess port name ([limitations]()).
+Or use `-b` (board) parameter to automatically guess port name ([limitations](https://github.com/apla/cuwire/issues/1)).
 
 <div class="terminal"><pre>
 <span class="prompt">$</span> <span class="cmd">cuwire upload -s samples/ArduinoVoltage/ArduinoVoltage.ino -b uno</span>
@@ -133,7 +133,7 @@ build folder: <span class="path">/var/folders/r4/d4l8c_ts4rsdc670pdkbtr0m0000gp/
 </pre></div>
 
 ## Serial monitor. You can use `-r` to define baudrate, `-p` (port) parameter to define port.
-Or use `-b` (board) parameter to automatically guess port name ([limitations]()).
+Or use `-b` (board) parameter to automatically guess port name ([limitations](https://github.com/apla/cuwire/issues/1)).
 
 <div class="terminal"><pre>
 <span class="prompt">$</span> <span class="cmd">cuwire console -b uno</span>
