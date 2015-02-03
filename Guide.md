@@ -95,7 +95,7 @@ matching arduino board name, USB device serial, manufacturer name.
 <span class="path">/dev/cu.Bluetooth-Incoming-Port</span>
 <span class="path">/dev/cu.Bluetooth-Modem</span>
 <span class="path">/dev/cu.wchusbserial14520</span> 0x1a86:0x7523
-<span class="path">/dev/cu.usbmodem14541</span> 0x2341:0x0043 <span class="path">Arduino Uno</span> #752323334353519072E1 <span class="yellow">Arduino (www.arduino.cc)</span>
+<span class="path">/dev/cu.usbmodem14541</span> Arduino Uno <span class="path">uno</span> #752323334353519072E1 <span class="yellow">Arduino (www.arduino.cc)</span>
 <span class="path">/dev/cu.SLAB_USBtoUART</span> 0x10c4:0xea60  #00897CA6 <span class="yellow">Silicon Labs</span>
 <span class="path">/dev/cu.usbserial-DC008W8T</span> 0x0403:0x6015  #DC008W8T <span class="yellow">FTDI</span>
 </pre></div>
