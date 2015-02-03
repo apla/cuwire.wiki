@@ -58,14 +58,14 @@ Supported preferences (for example please take a look to my own [prefs file](htt
 Build error: `no runtimes found #noRuntimesErr`. You'll need to install Arduino IDE.
 
 <div class="terminal"><pre>
-<span class="prompt">$</span> <span class="cmd">node cli.js build</span>
+<span class="prompt">$</span> <span class="cmd">cuwire build</span>
 <span class="cuwire">cuwire</span> <span class="err">no runtimes found #noRuntimesErr</span>
 </pre></div>
 
 Board list command.
 
 <div class="terminal"><pre>
-<span class="prompt">$</span> <span class="cmd">node cli.js boards</span>
+<span class="prompt">$</span> <span class="cmd">cuwire boards</span>
 <span class="cuwire">cuwire</span> <span class="err">no runtimes found #noRuntimesErr</span>
 <span class="cuwire">cuwire</span> boards available:
 <span class="yellow">RFduino Boards</span> (RFDuino:arm)
@@ -89,7 +89,7 @@ Usually lists port path/name. Also (if available) USB vendorId:productId,
 matching arduino board name, USB device serial, manufacturer name.
 
 <div class="terminal"><pre>
-<span class="prompt">$</span> <span class="cmd">node cli.js ports</span>
+<span class="prompt">$</span> <span class="cmd">cuwire ports</span>
 <span class="cuwire">cuwire</span> using runtime from <span class="path">/Applications/devel/Arduino.app/Contents/Java</span>
 <span class="cuwire">cuwire</span> serial ports available:
 <span class="path">/dev/cu.Bluetooth-Incoming-Port</span>
@@ -99,3 +99,75 @@ matching arduino board name, USB device serial, manufacturer name.
 <span class="path">/dev/cu.SLAB_USBtoUART</span> 0x10c4:0xea60  #00897CA6 <span class="yellow">Silicon Labs</span>
 <span class="path">/dev/cu.usbserial-DC008W8T</span> 0x0403:0x6015  #DC008W8T <span class="yellow">FTDI</span>
 </pre></div>
+
+Compile sketch `samples/ArduinoVoltage/ArduinoVoltage.ino`, targeting `pro mini` board model `16MHzatmega328`.
+
+<div class="terminal"><pre>
+<span class="prompt">$</span> <span class="cmd">cuwire build -s samples/ArduinoVoltage/ArduinoVoltage.ino -b pro -m cpu:16MHzatmega328</span>
+<span class="cuwire">cuwire</span> using runtime from <span class="path">/Applications/devel/Arduino.app/Contents/Java</span>
+<span class="cuwire">cuwire</span> compilation of <span class="path">samples/ArduinoVoltage/</span>
+build folder: <span class="path">/var/folders/r4/d4l8c_ts4rsdc670pdkbtr0m0000gp/T/ArduinoVoltage-cuwire-b7034700</span>
+<span class="yellow">core</span>	 compile arduino:avr CDC.cpp
+<span class="yellow">mkdir</span>	 done 24/24
+<span class="yellow">core</span>	 archive arduino:avr CDC.cpp
+<span class="yellow">core</span>	 compile arduino:avr HID.cpp
+<span class="yellow">core</span>	 archive arduino:avr HID.cpp
+<span class="yellow">core</span>	 compile arduino:avr HardwareSerial.cpp
+<span class="yellow">core</span>	 archive arduino:avr HardwareSerial.cpp
+<span class="yellow">core</span>	 compile arduino:avr HardwareSerial0.cpp
+<span class="yellow">core</span>	 archive arduino:avr HardwareSerial0.cpp
+<span class="yellow">core</span>	 compile arduino:avr HardwareSerial1.cpp
+<span class="yellow">core</span>	 archive arduino:avr HardwareSerial1.cpp
+<span class="yellow">core</span>	 compile arduino:avr HardwareSerial2.cpp
+<span class="yellow">core</span>	 archive arduino:avr HardwareSerial2.cpp
+<span class="yellow">core</span>	 compile arduino:avr HardwareSerial3.cpp
+<span class="yellow">core</span>	 archive arduino:avr HardwareSerial3.cpp
+<span class="yellow">core</span>	 compile arduino:avr IPAddress.cpp
+<span class="yellow">core</span>	 archive arduino:avr IPAddress.cpp
+<span class="yellow">core</span>	 compile arduino:avr Print.cpp
+<span class="yellow">core</span>	 archive arduino:avr Print.cpp
+<span class="yellow">core</span>	 compile arduino:avr Stream.cpp
+<span class="yellow">core</span>	 archive arduino:avr Stream.cpp
+<span class="yellow">core</span>	 compile arduino:avr Tone.cpp
+<span class="yellow">core</span>	 archive arduino:avr Tone.cpp
+<span class="yellow">core</span>	 compile arduino:avr USBCore.cpp
+<span class="yellow">core</span>	 archive arduino:avr USBCore.cpp
+<span class="yellow">core</span>	 compile arduino:avr WInterrupts.c
+<span class="yellow">core</span>	 archive arduino:avr WInterrupts.c
+<span class="yellow">core</span>	 compile arduino:avr WMath.cpp
+<span class="yellow">core</span>	 archive arduino:avr WMath.cpp
+<span class="yellow">core</span>	 compile arduino:avr WString.cpp
+<span class="yellow">core</span>	 archive arduino:avr WString.cpp
+<span class="yellow">core</span>	 compile arduino:avr abi.cpp
+<span class="yellow">core</span>	 archive arduino:avr abi.cpp
+<span class="yellow">core</span>	 compile arduino:avr hooks.c
+<span class="yellow">core</span>	 archive arduino:avr hooks.c
+<span class="yellow">core</span>	 compile arduino:avr main.cpp
+<span class="yellow">core</span>	 archive arduino:avr main.cpp
+<span class="yellow">core</span>	 compile arduino:avr new.cpp
+<span class="yellow">core</span>	 archive arduino:avr new.cpp
+<span class="yellow">core</span>	 compile arduino:avr wiring.c
+<span class="yellow">core</span>	 archive arduino:avr wiring.c
+<span class="yellow">core</span>	 compile arduino:avr wiring_analog.c
+<span class="yellow">core</span>	 archive arduino:avr wiring_analog.c
+<span class="yellow">core</span>	 compile arduino:avr wiring_digital.c
+<span class="yellow">core</span>	 archive arduino:avr wiring_digital.c
+<span class="yellow">core</span>	 compile arduino:avr wiring_shift.c
+<span class="yellow">core</span>	 archive arduino:avr wiring_shift.c
+<span class="yellow">core</span>	 compile arduino:avr wiring_pulse.c
+<span class="yellow">core</span>	 archive arduino:avr wiring_pulse.c
+<span class="yellow">core</span>	 done 48/48
+<span class="yellow">project</span>	 compile ArduinoVoltage.cpp
+<span class="yellow">project</span>	 done 1/1
+<span class="yellow">link</span>	 all together
+<span class="yellow">link</span>	 done 1/1
+<span class="yellow">obj-eep</span>	 objcopy eep
+<span class="yellow">obj-hex</span>	 objcopy hex
+<span class="yellow">obj-eep</span>	 done 1/1
+<span class="yellow">obj-hex</span>	 done 1/1
+<span class="yellow">size</span>	 determine compiled size
+<span class="yellow">size</span>	 text 3706/30720 data 220/2048 eeprom 0
+<span class="yellow">size</span>	 done 1/1
+<span class="yellow">compile</span>	 done
+</pre></div>
+
