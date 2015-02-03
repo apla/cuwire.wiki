@@ -19,10 +19,12 @@ npm install -g cuwire
 
 ``` sh
 cuwire compile -b <board name>
-cuwire upload -b <board name> -p
+cuwire upload -b <board name> -p <port name>
 cuwire ports
 cuwire boards
 ```
+
+See [below](#Usage) for usage examples
 
 ## Set Arduino install Location
 
@@ -171,3 +173,32 @@ build folder: <span class="path">/var/folders/r4/d4l8c_ts4rsdc670pdkbtr0m0000gp/
 <span class="yellow">compile</span>	 done
 </pre></div>
 
+Sketch compilation, then upload. You can use `-p` (port) parameter to define port.
+Or use `-b` (board) parameter to automatically guess port name ([limitations]()).
+
+<div class="terminal"><pre>
+<span class="prompt">$</span> <span class="cmd">cuwire upload -s samples/ArduinoVoltage/ArduinoVoltage.ino -b uno</span>
+<span class="cuwire">cuwire</span> using runtime from <span class="path">/Applications/devel/Arduino.app/Contents/Java</span>
+<span class="cuwire">cuwire</span> compilation of <span class="path">samples/ArduinoVoltage/</span>
+build folder: <span class="path">/var/folders/r4/d4l8c_ts4rsdc670pdkbtr0m0000gp/T/ArduinoVoltage-cuwire-b7034700</span>
+<span class="yellow">core</span>	 compile arduino:avr CDC.cpp
+<span class="yellow">mkdir</span>	 done 24/24
+...
+<span class="yellow">compile</span>	 done
+<span class="cuwire">cuwire</span> upload <span class="path">samples/ArduinoVoltage/</span> using port <span class="path">/dev/cu.usbmodem14541</span>
+<span class="yellow">upload</span> done
+</pre></div>
+
+Serial monitor. You can use `-r` to define baudrate, `-p` (port) parameter to define port.
+Or use `-b` (board) parameter to automatically guess port name ([limitations]()).
+
+<div class="terminal"><pre>
+<span class="prompt">$</span> <span class="cmd">cuwire console -b uno</span>
+<span class="cuwire">cuwire</span> using runtime from <span class="path">/Applications/devel/Arduino.app/Contents/Java</span>
+...
+4708 mV
+4688 mV
+1
+Now delay is 1 second
+...
+</pre></div>
