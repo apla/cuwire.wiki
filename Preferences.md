@@ -22,14 +22,18 @@ Supported preferences (for example please take a look to my own [prefs file](htt
  * arduino: non-standard Arduino IDE location
  * sketches: predefined sketches configuration
 
-## Set Arduino IDE install Location
+## Arduino folders
 
-Arduino IDE default locations for hardware and libraries will be scanned automatically.
+Arduino default locations for hardware and libraries will be scanned automatically.
+
+Arduino IDE folder:
 
 * On Mac OS X `/Applications/Arduino.app`
 
 * On Windows `C:\Program Files\Arduino` and `C:\Program Files (x86)\Arduino`
 
 * On Linux `/usr/share/arduino`
+
+Arduino User folder:
 
 * User's `Documents/Arduino` directory
