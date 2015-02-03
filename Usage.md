@@ -7,6 +7,16 @@ permalink: /cli/Usage/
 
 # Usage
 
+ok, you just installed `cuwire` utility. What's next?
+
+## Help
+
+Help command list all commands and options. Options depends on context, you probably don't need to pass sketch folder option when listing serial ports. But you can use board name instead of com port name for upload purpose. Below you can see some most important examples.
+
+<div class="terminal"><pre>
+<span class="prompt">$</span> <span class="cmd">cuwire help</span>
+</pre></div>
+
 ## Build error: `no runtimes found #noRuntimesErr`. You'll need to install Arduino IDE.
 
 <div class="terminal"><pre>
