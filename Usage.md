@@ -1,3 +1,10 @@
+---
+
+layout: wiki-cli-page
+permalink: /cli/Usage/
+
+---
+
 # Usage
 
 ## Build error: `no runtimes found #noRuntimesErr`. You'll need to install Arduino IDE.
