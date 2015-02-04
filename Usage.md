@@ -54,12 +54,41 @@ matching arduino board name, USB device serial, manufacturer name.
 <span class="prompt">$</span> <span class="cmd">cuwire ports</span>
 <span class="cuwire">cuwire</span> using runtime from <span class="path">/Applications/devel/Arduino.app/Contents/Java</span>
 <span class="cuwire">cuwire</span> serial ports available:
-<span class="path">/dev/cu.Bluetooth-Incoming-Port</span>
 <span class="path">/dev/cu.Bluetooth-Modem</span>
 <span class="path">/dev/cu.wchusbserial14520</span> 0x1a86:0x7523
 <span class="path">/dev/cu.usbmodem14541</span> Arduino Uno <span class="path">uno</span> #752323334353519072E1 <span class="yellow">Arduino (www.arduino.cc)</span>
 <span class="path">/dev/cu.SLAB_USBtoUART</span> 0x10c4:0xea60  #00897CA6 <span class="yellow">Silicon Labs</span>
 <span class="path">/dev/cu.usbserial-DC008W8T</span> 0x0403:0x6015  #DC008W8T <span class="yellow">FTDI</span>
+</pre></div>
+
+## Sketch compilation, then upload. You can use `-p` (port) parameter to define port.
+Or use `-b` (board) parameter to automatically guess port name ([limitations](https://github.com/apla/cuwire/issues/1)).
+
+<div class="terminal"><pre>
+<span class="prompt">$</span> <span class="cmd">cuwire upload -s samples/ArduinoVoltage/ArduinoVoltage.ino -b uno</span>
+<span class="cuwire">cuwire</span> using runtime from <span class="path">/Applications/devel/Arduino.app/Contents/Java</span>
+<span class="cuwire">cuwire</span> compilation of <span class="path">samples/ArduinoVoltage/</span>
+build folder: <span class="path">/var/folders/r4/d4l8c_ts4rsdc670pdkbtr0m0000gp/T/ArduinoVoltage-cuwire-b7034700</span>
+<span class="yellow">core</span>	 compile arduino:avr CDC.cpp
+<span class="yellow">mkdir</span>	 done 24/24
+...
+<span class="yellow">compile</span>	 done
+<span class="cuwire">cuwire</span> upload <span class="path">samples/ArduinoVoltage/</span> using port <span class="path">/dev/cu.usbmodem14541</span>
+<span class="yellow">upload</span> done
+</pre></div>
+
+## Serial monitor. You can use `-r` to define baudrate, `-p` (port) parameter to define port.
+Or use `-b` (board) parameter to automatically guess port name ([limitations](https://github.com/apla/cuwire/issues/1)).
+
+<div class="terminal"><pre>
+<span class="prompt">$</span> <span class="cmd">cuwire console -b uno</span>
+<span class="cuwire">cuwire</span> using runtime from <span class="path">/Applications/devel/Arduino.app/Contents/Java</span>
+...
+4708 mV
+4688 mV
+1
+Now delay is 1 second
+...
 </pre></div>
 
 ## Compile sketch `samples/ArduinoVoltage/ArduinoVoltage.ino`, targeting `pro mini` board model `16MHzatmega328`.
@@ -131,34 +160,4 @@ build folder: <span class="path">/var/folders/r4/d4l8c_ts4rsdc670pdkbtr0m0000gp/
 <span class="yellow">size</span>	 text 3706/30720 data 220/2048 eeprom 0
 <span class="yellow">size</span>	 done 1/1
 <span class="yellow">compile</span>	 done
-</pre></div>
-
-## Sketch compilation, then upload. You can use `-p` (port) parameter to define port.
-Or use `-b` (board) parameter to automatically guess port name ([limitations](https://github.com/apla/cuwire/issues/1)).
-
-<div class="terminal"><pre>
-<span class="prompt">$</span> <span class="cmd">cuwire upload -s samples/ArduinoVoltage/ArduinoVoltage.ino -b uno</span>
-<span class="cuwire">cuwire</span> using runtime from <span class="path">/Applications/devel/Arduino.app/Contents/Java</span>
-<span class="cuwire">cuwire</span> compilation of <span class="path">samples/ArduinoVoltage/</span>
-build folder: <span class="path">/var/folders/r4/d4l8c_ts4rsdc670pdkbtr0m0000gp/T/ArduinoVoltage-cuwire-b7034700</span>
-<span class="yellow">core</span>	 compile arduino:avr CDC.cpp
-<span class="yellow">mkdir</span>	 done 24/24
-...
-<span class="yellow">compile</span>	 done
-<span class="cuwire">cuwire</span> upload <span class="path">samples/ArduinoVoltage/</span> using port <span class="path">/dev/cu.usbmodem14541</span>
-<span class="yellow">upload</span> done
-</pre></div>
-
-## Serial monitor. You can use `-r` to define baudrate, `-p` (port) parameter to define port.
-Or use `-b` (board) parameter to automatically guess port name ([limitations](https://github.com/apla/cuwire/issues/1)).
-
-<div class="terminal"><pre>
-<span class="prompt">$</span> <span class="cmd">cuwire console -b uno</span>
-<span class="cuwire">cuwire</span> using runtime from <span class="path">/Applications/devel/Arduino.app/Contents/Java</span>
-...
-4708 mV
-4688 mV
-1
-Now delay is 1 second
-...
 </pre></div>
