@@ -13,3 +13,4 @@
 see:
  * https://github.com/ivankravets/platformio
  * http://codebender.cc
+ * https://github.com/potior/arduino-library-manager
