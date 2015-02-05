@@ -11,6 +11,10 @@ This project based on [Arduino IDE 3rd party hardware specification](https://git
 
 In future project will support any build system.
 
+## Easy migration plan
+
+For now, cuwire requires at least Arduino IDE 1.5+. In near future, cuwire will not depend on the IDE, but platform toolchain only. For beginners and switchers in case when we locate local installation of Arduino, Energia, Maple, Galileo and so on, we allow user to use that toolchain if toolchain major version is supported by cuwire.
+
 ## Tested platforms
 
 Compilation, upload and serial monitor is tested without issues on:
