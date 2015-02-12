@@ -1,3 +1,11 @@
+---
+
+layout: wiki-cli-page
+permalink: /cli/ToDo/
+
+---
+
+
 # TODO
 
 ### Sketch from example
