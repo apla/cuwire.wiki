@@ -19,6 +19,7 @@ permalink: /cli/ToDo/
 ### Additional library installation helper
 
 see:
- * https://github.com/ivankravets/platformio
- * http://codebender.cc
- * https://github.com/potior/arduino-library-manager
+
+ * [https://github.com/ivankravets/platformio](PlatformIO)
+ * [http://codebender.cc](CodeBender)
+ * [https://github.com/potior/arduino-library-manager](Java tool to manage libraries)
