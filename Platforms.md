@@ -25,6 +25,18 @@ Compilation, upload and serial monitor is tested without issues on:
 
 ## New platforms
 
+### DigiSpark [almost ready](https://github.com/digistump/DigistumpArduino)
+
+1. change runtime.ide.path to runtime.hardware.path
+2. add tools
+
+### Stellaris launchpad [platform.txt](https://gist.github.com/apla/5f2bfdee93ed75139620)
+
+1. add `platform.txt`
+1. add `<board-name>.build.board=<board.name>` for every board within `boards.txt`
+
+compiles just fine, upload requires some work
+
 ### MSP430 arduino integration - try [this](https://gist.github.com/apla/48d6613e614f57cbdec8) or [this](https://github.com/panStamp/panstamp/tree/master/arduino-1.5/arduino-1.5_patch/hardware/panstamp/msp430):
 
  * http://www.panstamp.com
