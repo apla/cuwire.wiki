@@ -1,3 +1,11 @@
+---
+
+layout: wiki-gui-page
+permalink: /cli/PlatformsMSP430/
+
+---
+
+
 ### MSP430 arduino integration
 
 Compile, upload, serial is working fine with MSP-EXP430G2.
