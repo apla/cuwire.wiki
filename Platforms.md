@@ -20,8 +20,12 @@ For now, cuwire requires at least Arduino IDE 1.5+. In near future, cuwire will 
 Compilation, upload and serial monitor is tested without issues on:
 
  * Atmel AVR: Arduino Uno, Arduino Mega 2560, Arduino Pro mini clone with USB-UART adapter;
- * Atmel ARM: Arduino Due
- * Nordic ARM: Rfduino ([HOWTO](PlatformsRFduino))
+ * Atmel ARM: Arduino Due;
+ * Nordic ARM: Rfduino ([more info…](PlatformsRFduino));
+ * TI Tiva: Stellaris launchpad ([more info…](PlatformsStellaris));
+ * TI msp430: MSP-EXP430G2 launchpad ([more info…](PlatformsMSP430));
+ * Intel x86: Galileo (compile only at this time, need to [solder serial cable](https://www.google.com/search?num=50&rls=en&q=weird+intel+galileo+3.5+jack), [diy cable community guide](https://communities.intel.com/message/208514#208514))([more info…](PlatformsIntel));
+ * STM32: chinese maple mini clone (STM32F1), compile only ([more info…](PlatformsSTM32)).
 
 ## New platforms
 
@@ -82,8 +86,6 @@ http://www.pjrc.com/teensy/teensyduino.html
 
 https://github.com/chipKIT32/chipKIT32-MAX
 http://chipkit.net/started/install-chipkit-software/installing-mpide-mac-os/
-
-### Intel Galileo and Edison
 
 ### more
 
