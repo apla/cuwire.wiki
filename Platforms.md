@@ -24,8 +24,11 @@ Compilation, upload and serial monitor is tested without issues on:
  * Nordic ARM: Rfduino ([more info…](PlatformsRFduino));
  * TI Tiva: Stellaris launchpad ([more info…](PlatformsStellaris));
  * TI msp430: MSP-EXP430G2 launchpad ([more info…](PlatformsMSP430));
+
+Compilation only:
+
  * Intel x86: Galileo (compile only at this time, need to [solder serial cable](https://www.google.com/search?num=50&rls=en&q=weird+intel+galileo+3.5+jack), [diy cable community guide](https://communities.intel.com/message/208514#208514))([more info…](PlatformsIntel));
- * STM32: chinese maple mini clone (STM32F1), compile only ([more info…](PlatformsSTM32)).
+ * STM32 using [Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32): chinese maple mini clone (STM32F1), compile only ([more info…](PlatformsSTM32)).
 
 ## New platforms
 
@@ -33,19 +36,6 @@ Compilation, upload and serial monitor is tested without issues on:
 
 1. change runtime.ide.path to runtime.hardware.path
 2. add tools
-
-### Stellaris launchpad [platform.txt](https://gist.github.com/apla/5f2bfdee93ed75139620)
-
-1. add `platform.txt`
-1. add `<board-name>.build.board=<board.name>` for every board within `boards.txt`
-
-compiles just fine, upload requires some work
-
-### MSP430 arduino integration - try [this](https://gist.github.com/apla/48d6613e614f57cbdec8) or [this](https://github.com/panStamp/panstamp/tree/master/arduino-1.5/arduino-1.5_patch/hardware/panstamp/msp430):
-
- * http://www.panstamp.com
- * http://forum.arduino.cc/index.php?topic=267356.0
- * https://github.com/panStamp/panstamp/wiki/First%20steps
 
 ### nRF51822
 
@@ -62,13 +52,6 @@ https://code.google.com/p/arduino-tiny/
 ### spark.io
 
 https://github.com/spark/spark-cli
-
-### STM32
-
- * http://www.rogerclark.net/stm32f103-and-maple-maple-mini-with-arduino-1-5-x-ide/
- * https://github.com/MakerLabMe/STM32_Arduino_Cores
- * https://github.com/Ell-i/Runtime/tree/master/stm32/variants
- * additional resources on [olimex](https://www.olimex.com/Products/Duino/STM32/OLIMEXINO-STM32/)
 
 ### ESP8266
 
