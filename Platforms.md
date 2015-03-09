@@ -26,25 +26,26 @@ Compilation, upload and serial monitor is tested without issues on:
  * TI msp430: MSP-EXP430G2 launchpad ([more info…](PlatformsTI));
  * Intel x86: Galileo
  * STM32 ARM: chinese maple mini clone (STM32F1), compile only, thanks to maple ide and another people involved [Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32)
+ * PJRC's AVR and ARM: [Teensy](http://www.pjrc.com/teensy/teensyduino.html)
 
 ## New platforms
 
-### DigiSpark [almost ready](https://github.com/digistump/DigistumpArduino)
+### ATtiny
+
+#### various ATtiny support
+
+TODO: guide, 1.5 package is ready
+
+https://code.google.com/p/arduino-tiny/
+
+#### DigiSpark [almost ready](https://github.com/digistump/DigistumpArduino)
 
 1. change runtime.ide.path to runtime.hardware.path
 2. add tools
 
-### nRF51822
-
-https://github.com/RedBearLab/nRF51822-Arduino
-
 ### MBED micro
 
 https://github.com/mbedmicro/mbed
-
-### ATtiny
-
-https://code.google.com/p/arduino-tiny/
 
 ### spark.io
 
@@ -58,10 +59,6 @@ https://github.com/spark/spark-cli
 
 ESP8266 power consumption http://www.esp8266.com/viewtopic.php?f=8&t=716
 
-### teensy
-
-http://www.pjrc.com/teensy/teensyduino.html
-
 ### PIC32
 
 https://github.com/chipKIT32/chipKIT32-MAX
@@ -70,6 +67,7 @@ http://chipkit.net/started/install-chipkit-software/installing-mpide-mac-os/
 ### more
 
 makefiles: https://github.com/TimReset/arduino-cmake
+
 additional platforms from: http://embedxcode.weebly.com
 
 https://github.com/mikaelpatel/Cosa
