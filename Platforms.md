@@ -22,13 +22,10 @@ Compilation, upload and serial monitor is tested without issues on:
  * Atmel AVR: Arduino Uno, Arduino Mega 2560, Arduino Pro mini clone with USB-UART adapter;
  * Atmel ARM: Arduino Due;
  * Nordic ARM: Rfduino ([more info…](PlatformsRFduino));
- * TI Tiva: Stellaris launchpad ([more info…](PlatformsStellaris));
- * TI msp430: MSP-EXP430G2 launchpad ([more info…](PlatformsMSP430));
-
-Compilation only:
-
- * Intel x86: Galileo (compile only at this time, need to [solder serial cable](https://www.google.com/search?num=50&rls=en&q=weird+intel+galileo+3.5+jack), [diy cable community guide](https://communities.intel.com/message/208514#208514))([more info…](PlatformsIntel));
- * STM32 using [Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32): chinese maple mini clone (STM32F1), compile only ([more info…](PlatformsSTM32)).
+ * TI Tiva: Stellaris launchpad ([more info…](PlatformsTI));
+ * TI msp430: MSP-EXP430G2 launchpad ([more info…](PlatformsTI));
+ * Intel x86: Galileo
+ * STM32 ARM: chinese maple mini clone (STM32F1), compile only, thanks to maple ide and another people involved [Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32)
 
 ## New platforms
 
