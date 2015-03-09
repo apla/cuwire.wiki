@@ -1,6 +1,6 @@
 ---
 
-layout: wiki-gui-page
+layout: wiki-cli-page
 permalink: /cli/Platforms/
 
 ---
@@ -15,18 +15,48 @@ In future project will support any build system.
 
 For now, cuwire requires at least Arduino IDE 1.5+. In near future, cuwire will not depend on the IDE, but platform toolchain only. For beginners and switchers in case when we locate local installation of Arduino, Energia, Maple, Galileo and so on, we allow user to use that toolchain if toolchain major version is supported by cuwire.
 
-## Tested platforms
+## Tested development boards
 
 Compilation, upload and serial monitor is tested without issues on:
 
- * Atmel AVR: Arduino Uno, Arduino Mega 2560, Arduino Pro mini clone with USB-UART adapter;
- * Atmel ARM: Arduino Due;
- * Nordic ARM: Rfduino ([more info…](PlatformsRFduino));
- * TI Tiva: Stellaris launchpad ([more info…](PlatformsTI));
- * TI msp430: MSP-EXP430G2 launchpad ([more info…](PlatformsTI));
- * Intel x86: Galileo
- * STM32 ARM: chinese maple mini clone (STM32F1), compile only, thanks to maple ide and another people involved [Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32)
- * PJRC's AVR and ARM: [Teensy](http://www.pjrc.com/teensy/teensyduino.html)
+[![atmel](atmel.svg)](PlatformsAtmel)
+
+[Atmel](PlatformsAtmel)
+
+ * Atmel AVR ATmega: **Arduino Uno**, **Arduino Mega 2560**, **Arduino Pro mini** clone with USB-UART adapter;
+ * Atmel AVR ATtiny: various boards, DigiSpark;
+ * Atmel ARM: **Arduino Due**;
+
+[![nordic semi](nordicsemi.svg)](PlatformsNordicSemi)
+
+[Nordic semi](PlatformsNordicSemi)
+
+ * Nordic ARM: **RFduino**;
+
+[![texas instruments](ti.svg)](PlatformsTI)
+
+[TI](PlatformsTI)
+
+ * TI ARM: **Stellaris launchpad**;
+ * TI msp430: **MSP-EXP430G2 launchpad**;
+
+[![intel](intel.svg)](PlatformsIntel)
+
+[Intel](PlatformsIntel)
+
+ * Intel x86: **Galileo**
+
+[![stm](stm.svg)](PlatformsSTM)
+
+[STM](PlatformsSTM)
+
+ * STM32 ARM: chinese maple mini clone (STM32F1), nucleo F1 — compile only
+
+[![freescale](freescale.svg)](PlatformsFreescale)
+
+[Freescale](PlatformsFreescale)
+
+ * Freescale ARM: **Teensy 3.x**
 
 ## New platforms
 

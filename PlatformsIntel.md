@@ -1,18 +1,28 @@
 ---
 
-layout: wiki-gui-page
+layout: wiki-cli-page
 permalink: /cli/PlatformsIntel/
 
 ---
 
-## Intel Galileo
+![intel](intel.svg)
 
-In 2013, Intel released Galileo, x86 developer board. This board, unlike others, contains not just microcontoller, but complete linux OS with userspace program, allowing to use hardware pins. 
+## Platform: Intel SoC
+
+In 2013, Intel released Galileo, x86 developer board. This board have preinstalled yocto linux
+with userspace program, allowing to use hardware pins.
 
 Later, Intel released Galileo update and Edison — much smaller hardware platform.
 
-For that boards Intel released modified Arduino IDE 1.5.3
+For that boards Intel released modified [Arduino IDE 1.5.3](http://www.intel.com/content/www/us/en/do-it-yourself/downloads-and-documentation.html).
 
-### Galileo
+### Boards
 
-Compilation works fine. To check sketch run I need to [solder serial cable](https://www.google.com/search?num=50&rls=en&q=weird+intel+galileo+3.5+jack), [diy cable community guide](https://communities.intel.com/message/208514#208514)
+#### Galileo
+
+Compilation works fine. To check sketch run I need to
+[solder serial cable](https://www.google.com/search?num=50&rls=en&q=weird+intel+galileo+3.5+jack);
+[diy cable community guide](https://communities.intel.com/message/208514#208514).
+
+#### Edison
+

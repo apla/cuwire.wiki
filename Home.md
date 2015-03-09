@@ -52,11 +52,16 @@ How to use command line utility
 
 Describes settings. You can set Arduino IDE custom location and per-folder sketch settings.
 
----
-
 ## [Platforms](Platforms)
 
 Supported and tested platforms, list of new platforms to check.
+
+![atmel](atmel.svg)
+![nordic semi](nordicsemi.svg)
+![texas instruments](ti.svg)
+![intel](intel.svg)
+![stm](stm.svg)
+![freescale](freescale.svg)
 
 ## [Build Process](Build)
 

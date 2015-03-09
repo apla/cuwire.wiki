@@ -1,28 +1,32 @@
 ---
 
-layout: wiki-gui-page
+layout: wiki-cli-page
 permalink: /cli/PlatformsNordicSemi/
 
 ---
 
+![nordic semi](nordicsemi.svg)
 
-## Nordic Semiconductor
+## Platform: Nordic Semiconductor 2.4GHz
 
-Nordic released some interesting wireless SoC's, most important is nRF51822 (BLE) and nRF51422. But, using this chip requires NDA, SDK is available only with $100 development kit.
+Nordic released some interesting wireless SoC's, most important is nRF51822 (BLE) and nRF51422.
+But, using this chip requires NDA, SDK is available only with $100 development kit.
 
-### RFduino
+### Boards
+
+#### RFduino
 
 Successfully founded on kickstarter, RFduino released Arduino core for nRF51822 and closed source binary bootloader.
 
-#### TODO: just bundle and release https://github.com/apla/RFduino
+##### TODO: just bundle and release https://github.com/apla/RFduino
 
-### RFduino opensource clone (not functional)
+#### RFduino opensource clone (not functional)
 
 https://github.com/d00616/nRF51duino
 
-### RedbearLab
+#### RedbearLab
 
-#### nRF51822
+##### nRF51822
 
 https://github.com/RedBearLab/nRF51822-Arduino
 

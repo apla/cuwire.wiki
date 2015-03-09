@@ -1,15 +1,25 @@
 ---
 
-layout: wiki-gui-page
+layout: wiki-cli-page
 permalink: /cli/PlatformsTI/
 
 ---
 
-TODO: guide to add TI Launchpad support for cuwire and Arduino IDE 1.5+
+![texas instruments](ti.svg)
 
 ## TI LaunchPads
 
-Texas Instruments have its own library of development boards, called `launchpads`. Launchpads provided for two families — 16bit msp430 and 32bit ARM (Tiva, Stellaris).
+Texas Instruments have its own library of development boards, called `launchpads`.
+Launchpads provided for two families — 16bit msp430 and 32bit ARM (Tiva C, Stellaris).
+
+### How To:
+
+To install support package for TI LaunchPads into `cuwire`, please follow this steps:
+
+ 1. Download [Energia IDE](http://energia.nu);
+ 2. run `cuwire migrate energia <path to energia>`
+
+TODO: add GUI support
 
 ### msp430 platform
 
