@@ -60,19 +60,6 @@ Compilation, upload and serial monitor is tested without issues on:
 
 ## New platforms
 
-### ATtiny
-
-#### various ATtiny support
-
-TODO: guide, 1.5 package is ready
-
-https://code.google.com/p/arduino-tiny/
-
-#### DigiSpark [almost ready](https://github.com/digistump/DigistumpArduino)
-
-1. change runtime.ide.path to runtime.hardware.path
-2. add tools
-
 ### MBED micro
 
 https://github.com/mbedmicro/mbed
@@ -91,8 +78,8 @@ ESP8266 power consumption http://www.esp8266.com/viewtopic.php?f=8&t=716
 
 ### PIC32
 
-https://github.com/chipKIT32/chipKIT32-MAX
-http://chipkit.net/started/install-chipkit-software/installing-mpide-mac-os/
+ * https://github.com/chipKIT32/chipKIT32-MAX
+ * http://chipkit.net/started/install-chipkit-software/installing-mpide-mac-os/
 
 ### more
 

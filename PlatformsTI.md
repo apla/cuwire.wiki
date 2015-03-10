@@ -17,7 +17,7 @@ Launchpads provided for two families — 16bit msp430 and 32bit ARM (Tiva C, Ste
 To install support package for TI LaunchPads into `cuwire`, please follow this steps:
 
  1. Download [Energia IDE](http://energia.nu);
- 2. run `cuwire migrate energia <path to energia>`
+ 2. Run `cuwire platform import energia <path to Energia IDE>`
 
 TODO: add GUI support
 
@@ -31,10 +31,8 @@ TODO: add support for [panstamp](http://www.panstamp.com/product/197/) and [TE-C
 
 ### ARM platform (Tiva, Stellaris)
 
-Got stellaris working by borrowing energia's hardware folders, added [platform.txt](https://gist.github.com/apla/5f2bfdee93ed75139620)
-
-1. add `platform.txt`
-1. add `<board-name>.build.board=<board.name>` for every board within `boards.txt`
+Got stellaris working by borrowing energia's hardware folders,
+added [platform.txt](https://gist.github.com/apla/5f2bfdee93ed75139620)
 
 ---
 
