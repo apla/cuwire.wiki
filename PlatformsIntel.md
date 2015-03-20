@@ -21,7 +21,7 @@ For that boards Intel released modified [Arduino IDE 1.5.3](http://www.intel.com
 To install support package for Intel Galileo and Edison into `cuwire`, please follow this steps:
 
 1. Download [Intel customized Arduino IDE](http://www.intel.com/content/www/us/en/do-it-yourself/downloads-and-documentation.html);
-2. Run `cuwire platform import intel <path to intel>`
+2. Run `cuwire platform import intel <path to Intel's Arduino IDE>`
 
 After import in Intel's Arduino IDE you'll see two Galileo/Edison menu. This is cannot be fixed at this time.
 

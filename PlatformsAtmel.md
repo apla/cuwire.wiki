@@ -11,7 +11,12 @@ permalink: /cli/PlatformsAtmel/
 
 ### ATmega Boards
 
-Most of Arduino ATmega boards is supported without hazzle.
+Most of Arduino ATmega boards are supported if you just have Arduino IDE installed.
+
+#### Teensy 2.x
+
+Teensy 2.x are supported via Teensyduino — Patch for Arduino IDE.
+You can follow [instruction on PJRC site](https://www.pjrc.com/teensy/teensyduino.html) to add Teensy support.
 
 ### ATtiny boards — not tested yet
 
