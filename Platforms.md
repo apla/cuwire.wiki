@@ -11,9 +11,13 @@ This project based on [Arduino IDE 3rd party hardware specification](https://git
 
 In future project will support any build system.
 
-## Easy migration plan
+Since Arduino 1.6.3 release cuwire not required to be installed along with Arduino IDE anymore.
 
-For now, cuwire requires at least Arduino IDE 1.5+. In near future, cuwire will not depend on the IDE, but platform toolchain only. For beginners and switchers in case when we locate local installation of Arduino, Energia, Maple, Galileo and so on, we allow user to use that toolchain if toolchain major version is supported by cuwire.
+## Platform toolchains
+
+
+* digistump https://github.com/boneskull/digistump-board-index https://digistump.com/board/index.php?topic=1770.msg8083#new
+* attiny https://github.com/damellis/attiny/tree/ide-1.6.x-boards-manager
 
 ## Tested development boards
 
