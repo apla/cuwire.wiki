@@ -15,7 +15,7 @@ Since Arduino 1.6.3 release cuwire not required to be installed along with Ardui
 
 ## Platform toolchains
 
-
+* various adafruit https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
 * digistump https://github.com/boneskull/digistump-board-index https://digistump.com/board/index.php?topic=1770.msg8083#new
 * attiny https://github.com/damellis/attiny/tree/ide-1.6.x-boards-manager
 
